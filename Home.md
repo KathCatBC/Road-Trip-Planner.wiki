@@ -17,3 +17,35 @@ var settings = {
 $.ajax(settings).done(function (response) {
   console.log(response);
 });
+
+
+Yelp Response:
+
+{
+  "categories": [
+    {
+      "alias": "delis",
+      "title": "Delis"
+    },
+    {
+      "alias": "fooddeliveryservices",
+      "title": "Food Delivery Services"
+    },
+    {
+      "alias": "couriers",
+      "title": "Couriers & Delivery Services"
+    }
+  ],
+  "businesses": [],
+  "terms": [
+    {
+      "text": "Delivery"
+    },
+    {
+      "text": "delivery food"
+    },
+    {
+      "text": "pizza delivery"
+    }
+  ]
+}
