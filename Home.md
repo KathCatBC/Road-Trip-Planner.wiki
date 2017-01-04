@@ -1,6 +1,7 @@
 Welcome to the Road-Trip-Planner wiki!
 
 Yelp API call
+
 var settings = {
   "async": true,
   "crossDomain": true,
