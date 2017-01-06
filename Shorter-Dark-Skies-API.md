@@ -1,3 +1,19 @@
+var settings = {
+  "async": true,
+  "crossDomain": true,
+  "url": "https://api.darksky.net/forecast/21641b7b2b96f7eede5a22906c35deb8/39.9658,-75.1811?exclude=flags%2Cminutely%2Chourly",
+  "method": "GET",
+  "headers": {
+    "cache-control": "no-cache",
+    "postman-token": "9e8cdee1-a010-8686-d88e-b09baf05a9df"
+  }
+}
+
+$.ajax(settings).done(function (response) {
+  console.log(response);
+});
+
+
 {
     "latitude": 39.9658,
     "longitude": -75.1811,
